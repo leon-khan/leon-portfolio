@@ -1,0 +1,87 @@
+{
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Leon Khan",
+    "tagline": "Machine Learning Engineer",
+    "bio": "I build intelligent systems that turn raw data into meaningful decisions. Passionate about NLP and computer vision, I enjoy tackling real-world problems where machine learning can make a genuine impact.",
+    "_bio_note": " Machine Learning enthusiast turning data into intelligent, real-world solutions. Passionate about building scalable AI systems that solve meaningful problems.",
+    "whatsappUrl": "https://wa.me/8801781264621",
+    "profilePhoto": "/profile.jpg"
+  },
+  "about": {
+    "heading": "About Me",
+    "body": "I'm Leon Khan, a Machine Learning Engineer with a deep interest in building data-driven solutions. My journey into ML started with a fascination for how patterns hidden in data can be used to automate decisions and generate insights at scale.\n\nOver the years I've worked across the full ML lifecycle — from exploratory data analysis and feature engineering, to model training, evaluation, and deployment. I'm comfortable with both classical ML and modern deep learning architectures, and I enjoy the challenge of optimising models for real-world constraints like latency and memory.\n\nWhen I'm not experimenting with new models, you'll find me competing on Kaggle, contributing to open-source projects, or reading the latest research papers. I'm always looking for opportunities to apply ML to problems that matter.",
+    "_body_note": "I’m a Computer Science student with a strong focus on Machine Learning, where I enjoy turning data into practical, real-world solutions. I’ve worked on projects ranging from predictive models to deep learning applications, and I’m continuously exploring new ways to build intelligent, impactful systems.",
+    "email": "leonkhan324063@gmail.com",
+    "github": "https://github.com/leon-khan",
+    "linkedin": "https://www.linkedin.com/in/leon-khan-24a724406",
+    "kaggle": "https://www.kaggle.com/leonkhan324063"
+  },
+  "skills": {
+    "heading": "Skills",
+    "groups": [
+      {
+        "label": "Languages",
+        "items": ["Python", "SQL"]
+      },
+      {
+        "label": "ML / AI",
+        "items": ["TensorFlow", "PyTorch", "scikit-learn", "Pandas", "NumPy"]
+      },
+      {
+        "label": "Tools",
+        "items": ["Git", "GitHub", "Google Colab", "Jupyter", "Docker", "VS Code"]
+      },
+      {
+        "label": "Other",
+        "items": ["Kaggle", "Linux"]
+      }
+    ],
+    "cvUrl": "/resume.pdf"
+  },
+  "projects": {
+    "heading": "Projects",
+    "items": [
+      {
+        "slug": "project-1",
+        "title": "Sentiment Analysis Engine",
+        "category": "NLP",
+        "description": "A fine-tuned BERT-based model that classifies customer reviews into positive, neutral, and negative sentiment with 92% accuracy. Built a lightweight Flask API for real-time inference.",
+        "_description_note": "TODO: Leon to replace",
+        "image": "/projects/project-1.jpg",
+        "github": "https://github.com/leon-khan",
+        "demo": ""
+      },
+      {
+        "slug": "project-2",
+        "title": "Image Classifier",
+        "category": "Computer Vision",
+        "description": "A CNN trained on a custom dataset of 15,000 images using transfer learning from ResNet-50. Achieved 89% top-1 accuracy with a Streamlit demo app for live image uploads.",
+        "_description_note": "description_note",
+        "image": "/projects/project-2.jpg",
+        "github": "https://github.com/leon-khan",
+        "demo": ""
+      },
+      {
+        "slug": "project-3",
+        "title": "Demand Forecasting Model",
+        "category": "Time Series",
+        "description": "An ensemble combining LSTM and XGBoost to forecast retail demand across 500+ SKUs. Reduced MAPE by 18% compared to the baseline moving average model.",
+        "_description_note": "description_note",
+        "image": "/projects/project-3.jpg",
+        "github": "https://github.com/leon-khan",
+        "demo": ""
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get In Touch",
+    "subheading": "Have a project in mind or want to collaborate? I'd love to hear from you. Drop me a message and I'll get back to you as soon as possible.",
+    "_subheading_note": "description_note",
+    "email": "leonkhan324063@gmail.com"
+  },
+  "footer": {
+    "name": "Leon Khan",
+    "year": 2026
+  }
+}
